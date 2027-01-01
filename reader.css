@@ -506,6 +506,10 @@ body.drawer-open .drawer-backdrop {
   color: var(--ink-soft);
 }
 
+.home-meta a {
+  color: inherit;
+}
+
 @media (max-width: 640px) {
   .topnav .home-link {
     display: none;
